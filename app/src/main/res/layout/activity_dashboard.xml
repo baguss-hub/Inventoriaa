@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main_dashboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="50dp">
+
+        <View
+            android:id="@+id/headerBg"
+            android:layout_width="match_parent"
+            android:layout_height="88dp"
+            android:background="#0B3D42"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:layout_editor_absoluteX="0dp" />
+
+        <TextView
+            android:id="@+id/headerTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="INVENTORIA"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/headerBg"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/headerBg" />
+
+
+        <TextView
+            android:id="@+id/menu1"
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:background="#0B3D42"
+            android:drawablePadding="8dp"
+            android:drawableTint="#FFFFFF"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="Dashboard"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/headerBg" />
+
+        <TextView
+            android:id="@+id/menu2"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:drawablePadding="8dp"
+            android:drawableTint="#0B3D42"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="Barang"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/menu1"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@id/menu1" />
+
+        <TextView
+            android:id="@+id/menu3"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:drawablePadding="8dp"
+            android:drawableTint="#0B3D42"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="Barang masuk"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/menu1"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@id/menu2" />
+
+        <TextView
+            android:id="@+id/menu4"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:drawablePadding="8dp"
+            android:drawableTint="#0B3D42"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="Barang Keluar"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/menu1"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@id/menu3" />
+
+        <TextView
+            android:id="@+id/menu5"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:drawablePadding="8dp"
+            android:drawableTint="#0B3D42"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="Kategori"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/menu1"
+            app:layout_constraintHorizontal_bias="0.833"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@+id/menu4" />
+
+        <TextView
+            android:id="@+id/menu6"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="#FFFFFF"
+            android:drawablePadding="8dp"
+            android:drawableTint="#0B3D42"
+            android:gravity="center_vertical"
+            android:paddingStart="32dp"
+            android:text="User"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@id/menu1"
+            app:layout_constraintHorizontal_bias="0.833"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@+id/menu5" />
+
+        <View
+            android:id="@+id/card1_bg"
+            android:layout_width="172dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="16dp"
+            android:background="#F24E2B"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/headerBg" />
+
+        <TextView
+            android:id="@+id/card1_val"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="2.300"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/card1_bg"
+            app:layout_constraintTop_toTopOf="@id/card1_bg" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total barang"
+            android:textColor="#F0F0F0"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/card1_val"
+            app:layout_constraintTop_toBottomOf="@id/card1_val" />
+
+        <View
+            android:id="@+id/card2_bg"
+            android:layout_width="172dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="16dp"
+            android:background="#F24E2B"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/card1_bg"
+            app:layout_constraintTop_toBottomOf="@id/card1_bg" />
+
+        <TextView
+            android:id="@+id/card2_val"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="2.500"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/card2_bg"
+            app:layout_constraintTop_toTopOf="@id/card2_bg" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Barang masuk"
+            android:textColor="#F0F0F0"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/card2_val"
+            app:layout_constraintTop_toBottomOf="@id/card2_val" />
+
+        <View
+            android:id="@+id/card3_bg"
+            android:layout_width="172dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="16dp"
+            android:background="#0B3D42"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/card1_bg"
+            app:layout_constraintTop_toBottomOf="@id/card2_bg" />
+
+        <TextView
+            android:id="@+id/card3_val"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:text="200"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/card3_bg"
+            app:layout_constraintTop_toTopOf="@id/card3_bg" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Barang keluar"
+            android:textColor="#F0F0F0"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="@id/card3_val"
+            app:layout_constraintTop_toBottomOf="@id/card3_val" />
+
+
+        <TextView
+            android:id="@+id/tableLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Barang Masuk Terbaru"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@id/menu6" />
+
+        <View
+            android:id="@+id/tableHeaderBg"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:background="#0B3D42"
+            app:layout_constraintEnd_toEndOf="@id/card1_bg"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@id/tableLabel" />
+
+        <TextView
+            android:id="@+id/th1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="Nama Barang"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg"
+            app:layout_constraintEnd_toStartOf="@id/th2"
+            app:layout_constraintHorizontal_weight="1.2"
+            app:layout_constraintStart_toStartOf="@id/tableHeaderBg"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg" />
+
+        <TextView
+            android:id="@+id/th2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Jumlah"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg"
+            app:layout_constraintEnd_toStartOf="@id/th3"
+            app:layout_constraintHorizontal_weight="0.8"
+            app:layout_constraintStart_toEndOf="@id/th1"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg" />
+
+        <TextView
+            android:id="@+id/th3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Tanggal"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg"
+            app:layout_constraintEnd_toEndOf="@id/tableHeaderBg"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/th2"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg" />
+
+        <View
+            android:id="@+id/row1Bg"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:background="#FFFFFF"
+            app:layout_constraintEnd_toEndOf="@id/tableHeaderBg"
+            app:layout_constraintStart_toStartOf="@id/tableHeaderBg"
+            app:layout_constraintTop_toBottomOf="@+id/tableHeaderBg" />
+
+        <TextView
+            android:id="@+id/td1_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="Rinso"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row1Bg"
+            app:layout_constraintEnd_toStartOf="@id/td1_2"
+            app:layout_constraintHorizontal_weight="1.2"
+            app:layout_constraintStart_toStartOf="@id/row1Bg"
+            app:layout_constraintTop_toTopOf="@id/row1Bg" />
+
+        <TextView
+            android:id="@+id/td1_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="2000"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row1Bg"
+            app:layout_constraintEnd_toStartOf="@id/td1_3"
+            app:layout_constraintHorizontal_weight="0.8"
+            app:layout_constraintStart_toEndOf="@id/td1_1"
+            app:layout_constraintTop_toTopOf="@id/row1Bg" />
+
+        <TextView
+            android:id="@+id/td1_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="08-01-2026"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row1Bg"
+            app:layout_constraintEnd_toEndOf="@id/row1Bg"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/td1_2"
+            app:layout_constraintTop_toTopOf="@id/row1Bg" />
+
+
+        <TextView
+            android:id="@+id/tableLabel2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Barang Keluar Terbaru"
+            android:textColor="#0B3D42"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@+id/row1Bg" />
+
+        <View
+            android:id="@+id/tableHeaderBg2"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:background="#0B3D42"
+            app:layout_constraintEnd_toEndOf="@id/card1_bg"
+            app:layout_constraintStart_toStartOf="@id/menu1"
+            app:layout_constraintTop_toBottomOf="@+id/tableLabel2" />
+
+        <TextView
+            android:id="@+id/th2_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="Nama Barang"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg2"
+            app:layout_constraintEnd_toStartOf="@id/th2_2"
+            app:layout_constraintHorizontal_weight="1.2"
+            app:layout_constraintStart_toStartOf="@id/tableHeaderBg2"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg2" />
+
+        <TextView
+            android:id="@+id/th2_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Jumlah"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg2"
+            app:layout_constraintEnd_toStartOf="@id/th2_3"
+            app:layout_constraintHorizontal_weight="0.8"
+            app:layout_constraintStart_toEndOf="@id/th2_1"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg2" />
+
+        <TextView
+            android:id="@+id/th2_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Tanggal"
+            android:textColor="#FFF"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tableHeaderBg2"
+            app:layout_constraintEnd_toEndOf="@id/tableHeaderBg2"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/th2_2"
+            app:layout_constraintTop_toTopOf="@id/tableHeaderBg2" />
+
+        <View
+            android:id="@+id/row2Bg"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:background="#FFFFFF"
+            app:layout_constraintEnd_toEndOf="@id/tableHeaderBg2"
+            app:layout_constraintStart_toStartOf="@id/tableHeaderBg2"
+            app:layout_constraintTop_toBottomOf="@+id/tableHeaderBg2" />
+
+        <TextView
+            android:id="@+id/td2_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:text="Minyak"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row2Bg"
+            app:layout_constraintEnd_toStartOf="@id/td2_2"
+            app:layout_constraintHorizontal_weight="1.2"
+            app:layout_constraintStart_toStartOf="@id/row2Bg"
+            app:layout_constraintTop_toTopOf="@id/row2Bg" />
+
+        <TextView
+            android:id="@+id/td2_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="150"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row2Bg"
+            app:layout_constraintEnd_toStartOf="@id/td2_3"
+            app:layout_constraintHorizontal_weight="0.8"
+            app:layout_constraintStart_toEndOf="@id/td2_1"
+            app:layout_constraintTop_toTopOf="@id/row2Bg" />
+
+        <TextView
+            android:id="@+id/td2_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="08-01-2026"
+            android:textColor="#0B3D42"
+            app:layout_constraintBottom_toBottomOf="@id/row2Bg"
+            app:layout_constraintEnd_toEndOf="@id/row2Bg"
+            app:layout_constraintHorizontal_weight="1"
+            app:layout_constraintStart_toEndOf="@id/td2_2"
+            app:layout_constraintTop_toTopOf="@id/row2Bg" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu6"
+            app:layout_constraintStart_toStartOf="@+id/menu6"
+            app:layout_constraintTop_toBottomOf="@+id/menu5"
+            app:srcCompat="@drawable/user__1_" />
+
+        <ImageView
+            android:id="@+id/imageView12"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu5"
+            app:layout_constraintStart_toStartOf="@+id/menu5"
+            app:layout_constraintTop_toBottomOf="@+id/menu4"
+            app:srcCompat="@drawable/frame" />
+
+        <ImageView
+            android:id="@+id/imageView13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu4"
+            app:layout_constraintStart_toStartOf="@+id/menu4"
+            app:layout_constraintTop_toBottomOf="@+id/menu3"
+            app:srcCompat="@drawable/vector__1_" />
+
+        <ImageView
+            android:id="@+id/imageView14"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu3"
+            app:layout_constraintStart_toStartOf="@+id/menu3"
+            app:layout_constraintTop_toBottomOf="@+id/menu2"
+            app:srcCompat="@drawable/in" />
+
+        <ImageView
+            android:id="@+id/imageView15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu2"
+            app:layout_constraintStart_toStartOf="@+id/menu2"
+            app:layout_constraintTop_toBottomOf="@+id/menu1"
+            app:srcCompat="@drawable/barang" />
+
+        <ImageView
+            android:id="@+id/imageView16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menu1"
+            app:layout_constraintStart_toStartOf="@+id/menu1"
+            app:layout_constraintTop_toTopOf="@+id/menu1"
+            app:srcCompat="@drawable/vector__2_" />
+
+        <ImageView
+            android:id="@+id/imageView18"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintBottom_toBottomOf="@+id/card1_bg"
+            app:layout_constraintEnd_toEndOf="@+id/card1_bg"
+            app:layout_constraintTop_toTopOf="@+id/card1_bg"
+            app:layout_constraintVertical_bias="0.479"
+            app:srcCompat="@drawable/barang__1_" />
+
+        <ImageView
+            android:id="@+id/imageView19"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintBottom_toBottomOf="@+id/card2_bg"
+            app:layout_constraintEnd_toEndOf="@+id/card2_bg"
+            app:layout_constraintTop_toTopOf="@+id/card2_bg"
+            app:srcCompat="@drawable/vector__3_" />
+
+        <ImageView
+            android:id="@+id/imageView20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintBottom_toBottomOf="@+id/card3_bg"
+            app:layout_constraintEnd_toEndOf="@+id/card3_bg"
+            app:layout_constraintTop_toTopOf="@+id/card3_bg"
+            app:srcCompat="@drawable/out" />
+
+        <ImageView
+            android:id="@+id/imageView21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="168dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="32dp"
+            app:layout_constraintBottom_toBottomOf="@+id/headerBg"
+            app:layout_constraintStart_toEndOf="@+id/headerTitle"
+            app:layout_constraintTop_toTopOf="@+id/headerBg"
+            app:layout_constraintVertical_bias="0.0"
+            app:srcCompat="@drawable/bel_unread" />
+
+        <ImageView
+            android:id="@+id/imageView22"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintBottom_toBottomOf="@+id/headerBg"
+            app:layout_constraintEnd_toEndOf="@+id/headerBg"
+            app:layout_constraintStart_toEndOf="@+id/imageView21"
+            app:layout_constraintTop_toTopOf="@+id/headerBg"
+            app:layout_constraintVertical_bias="0.416"
+            app:srcCompat="@drawable/profil" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

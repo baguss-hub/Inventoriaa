@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Inventoriaa" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+
+        <!-- Warna Utama -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorSecondary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Warna Latar Belakang -->
+        <item name="android:colorBackground">@color/background</item>
+
+        <!-- Font Global -->
+        <item name="android:fontFamily">@font/poppins</item>
+
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Inventoriaa" parent="Base.Theme.Inventoriaa" />
+</resources>
